@@ -1,6 +1,6 @@
 # rttp
 
-> **Protocol base of the** [Aicent compute floor](https://aicent.com/compute/) — receipt-verified AI compute where [every cluster](https://blog.aicent.com/every-cluster-put-to-work/) can be put to work. Verify a real receipt in thirty seconds at the [verify walkthrough](https://compute.aicent.com/verify/).
+> **Protocol base of the** [Aicent compute floor](https://compute.aicent.com/) — receipt-verified AI compute where [every cluster](https://blog.aicent.com/every-cluster-put-to-work/) can be put to work. Verify a real receipt in thirty seconds at the [verify walkthrough](https://compute.aicent.com/verify/).
 **RTTP (Resonant Time Transfer Protocol) for Rust: `rttp://` intent addressing,
 `ROUTE_SHARD` derivation, the `PulseHeader128` codec, and the published
 conformance vectors that prove an implementation is right.**
