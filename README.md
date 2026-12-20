@@ -129,13 +129,15 @@ Nothing in this crate is ever accepted because a check could not be performed.
 * **`rttp` URI scheme** -- **registered**: IANA "URI Schemes" registry,
   Provisional, **CRI 27** (2026-09-22), submitted under RFC 7595.
 * **Internet-Draft (IETF)** -- under IETF review as the combined Individual
-  Submission Internet-Draft `draft-li-rttp-iqa-addressing` (revision -03,
-  44 pp., 2026-11-21, informational -- both schemes, one document):
+  Submission Internet-Draft `draft-li-rttp-iqa-addressing` (revision -04,
+  54 pp., 2026-12-20, informational -- both schemes, one document):
   https://datatracker.ietf.org/doc/draft-li-rttp-iqa-addressing/ .
-  TXT sha256 `73470850daae844c51f281d6acf6d74419bb1b8c762270f1c411469c78cbc52c`.
+  TXT sha256 `c2df169d67bf7a0688c5fbd1a2fac852511639f33d2e52b3863536792d678992`.
   The vector sets shipped in the published packages cite revision -02
-  (TXT sha256 `02491c5a...`); revision -03 preserves the section
-  numbering, so every citation remains valid.
+  (TXT sha256 `02491c5a...`); revision -04 preserves the section
+  numbering, closed sets, refusal priorities and wire encodings, so every
+  citation remains valid. Revision -03 (44 pp., 2026-11-21) remains a
+  submitted historical snapshot.
   An Internet-Draft is a working document -- it is not an IETF standard and
   carries no IETF endorsement.
 * **Conformance records** -- sealed runs and vector families:
@@ -192,6 +194,21 @@ sec. 8 (refusal vocabulary) -- keep their meaning; -03 adds
 clarifications (response semantics, organ roles, window lengths framed
 as deployment parameters) rather than changes. The vector sets shipped
 in the published 1.3.x packages cite -02 and remain valid.
+
+Where this crate and the I-D disagree, **the I-D wins and the crate is
+wrong.** Please report it.
+
+## Notes on revision -04 (2026-12-20)
+
+Revision -04 (2026-12-20, 54 pp.) preserves the section numbering of -02/-03;
+nothing in this crate changes. The sections this crate implements -- sec. 4
+(URI grammar), sec. 6 (trust lease), sec. 7 (wire formats), sec. 8 (refusal
+vocabulary) -- keep their meaning. -04 adds sec. 6.5 (sealed records),
+sec. 8.2.1/8.2.2 (scoped seal keys and Organ Authorization credentials),
+and sec. 11.3 (a requested refusal-reason registry); no byte of either
+128-octet frame changes. The vector sets shipped in the published 1.3.x
+packages cite -02 and remain valid. Revision -03 (44 pp., 2026-11-21)
+remains a submitted historical snapshot.
 
 Where this crate and the I-D disagree, **the I-D wins and the crate is
 wrong.** Please report it.
