@@ -8,6 +8,10 @@ conformance vectors that prove an implementation is right.**
 In the two-scheme line: `rttp` resolves **where & when**; the sibling
 [`iqa-org`](https://github.com/Aicent-Stack/iqa-org) crate's `iqa` scheme
 states **whether** -- and where the two agree, action begins.
+The 1.4.0 release line is archived at [`URI/V1.4.0/`](URI/V1.4.0/)
+(Python, JavaScript and Rust sources, published vectors and changelogs),
+published to PyPI / npm / crates.io and byte-verified at
+https://iqa.org/downloads/#packages .
 [AICENT-002 sec. 4.1](https://rttp.com/URI/) - [sec. 10](https://rttp.com/URI/) - spec v1.2.6 - zero dependencies (default build) - `#![forbid(unsafe_code)]`
 
 ---
@@ -88,7 +92,7 @@ were already zero, so readers of the old layout keep working.
 ### Seal -- sovereign envelope (feature `ed25519`)
 
 ```toml
-rttp = { version = "1.3.2", features = ["ed25519"] }
+rttp = { version = "1.4.0", features = ["ed25519"] }
 ```
 
 Ed25519, self-certifying (`AID = SHA-256(public key)`), canonical signing
@@ -118,7 +122,7 @@ Nothing in this crate is ever accepted because a check could not be performed.
 
 | Ecosystem | Name | Status |
 |:---|:---|:---|
-| crates.io | `rttp` | **this crate** -- `1.3.2`; the first formal (non-pre-release) publication was `1.3.1`; the earlier `1.2.8-alpha` remains published and is not yanked |
+| crates.io | `rttp` | **this crate** -- `1.4.0`; the first formal (non-pre-release) publication was `1.3.1`; the earlier `1.2.8-alpha` remains published and is not yanked |
 | PyPI | `rttp` | **published** -- the Python reference implementation; `pip install rttp` |
 | npm | **`@aicent/rttp`** | **published** -- the JavaScript independent implementation |
 
@@ -146,7 +150,7 @@ Nothing in this crate is ever accepted because a check could not be performed.
 * **Frame layout** -- AICENT-002 sec. 4.1, extended by `SPEC/RTTP-FRAME-EXT-v1.2.6.md`.
 * **Seal envelope** -- `SPEC/RTTP-SEAL-ENVELOPE-v1.2.6.md`, a **draft**.
 * **AE-128** -- the answer-side counterpart of the pulse frame lives in the
-  sibling crate `iqa-org` 1.3.2 (`iqa_org::envelope`); the two carriers do not
+  sibling crate `iqa-org` 1.4.0 (`iqa_org::envelope`); the two carriers do not
   parse each other and MUST NOT be conflated.
 
 Where this crate and a specification disagree, **the specification wins and
