@@ -130,8 +130,7 @@ Nothing in this crate is ever accepted because a check could not be performed.
 
 ## Specification status
 
-* **`rttp` URI scheme** -- **registered**: IANA "URI Schemes" registry,
-  Provisional, **CRI 27** (2026-09-22), submitted under RFC 7595.
+* **IANA Provisional CRI 27.**
 * **Internet-Draft (IETF)** -- under IETF review as the combined Individual
   Submission Internet-Draft `draft-li-rttp-iqa-addressing` (revision -04,
   54 pp., 2026-12-20, informational -- both schemes, one document):
